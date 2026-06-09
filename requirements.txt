@@ -1,0 +1,6 @@
+# 运行依赖（版本下限对应已验证可用的版本，避免装到 API 不兼容的旧版）
+requests>=2.28
+uiautomation>=2.0      # 仅 Windows，演示模式（DEMO_MODE=1）下不需要
+loguru>=0.7
+python-dotenv>=1.0
+flet>=0.70             # GUI 使用大写 ft.Icons/ft.Colors 等新版 API
